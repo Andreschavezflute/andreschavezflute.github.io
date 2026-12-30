@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andrés Chávez · Flautista</title>
+<style>
+:root{--bg:#f7f4ee;--fg:#1d1b19;--mute:#6b655d;--acc:#8a5a14;--card:#fff;--line:#e3ddd2}
+@media(prefers-color-scheme:dark){:root{--bg:#141312;--fg:#eee9e0;--mute:#a49d92;--acc:#d9a54c;--card:#1e1c1a;--line:#33302c}}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{background:var(--bg);color:var(--fg);font:17px/1.65 system-ui,sans-serif}
+h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.15}a{color:var(--acc)}section{max-width:880px;margin:auto;padding:56px 22px;border-top:1px solid var(--line);scroll-margin-top:60px}h2{font-size:2rem;margin-bottom:22px}p+p{margin-top:14px}
+[lang=en] .es,[lang=es] .en{display:none!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+header{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px;padding:10px 20px}
+header b{font:1.15rem Georgia,serif;margin-right:auto}nav{display:flex;gap:20px}nav a{color:var(--fg);text-decoration:none;font-size:.95rem}
+header button{background:none;border:1px solid var(--line);color:var(--fg);border-radius:8px;padding:6px 11px;cursor:pointer;font:inherit;font-size:.9rem}#menu{display:none}
+@media(max-width:700px){#menu{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;padding:16px 22px;border-bottom:1px solid var(--line)}nav.open{display:flex}}
+</style>
+<header><b>Andrés Chávez</b>
+<nav id="nav">
+<a href="#bio"><span class="es">Biografía</span><span class="en">About</span></a>
+<a href="#trayectoria"><span class="es">Trayectoria</span><span class="en">Career</span></a>
+<a href="#proyectos"><span class="es">Proyectos</span><span class="en">Projects</span></a>
+<a href="#composiciones"><span class="es">Composiciones</span><span class="en">Compositions</span></a>
+<a href="#contacto"><span class="es">Contacto</span><span class="en">Contact</span></a>
+</nav>
+<button id="lang">EN</button><button id="menu" aria-label="Menú" aria-expanded="false">☰</button></header>
+<style>.hero{max-width:880px;margin:auto;padding:72px 22px}.hero h1{font-size:clamp(2.6rem,9vw,4.8rem)}.hero p{color:var(--mute);font-size:1.15rem;margin-top:18px;max-width:34em}.kick{color:var(--acc);letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;margin-bottom:14px}</style>
+<div class="hero">
+<div class="kick"><span class="es">Flautista profesional · Profesor de flauta · Desarrollador</span><span class="en">Professional flutist · Flute teacher · Developer</span></div>
+<h1>Andrés Rodolfo<br>Chávez Becerra</h1>
+<p><span class="es">Interpretación, enseñanza y tecnología musical desde el Eje Cafetero colombiano.</span><span class="en">Music performance, teaching and technology from Colombia's coffee region.</span></p>
+</div>
+<section id="bio"><h2><span class="es">Biografía</span><span class="en">About</span></h2>
+<div class="es"><p>Andrés Chávez es un flautista profesional nacido en Santuario, Risaralda, Colombia. Se formó como Licenciado en Música en la Universidad Tecnológica de Pereira y como Magíster en Interpretación Musical en Southeastern Louisiana University (Estados Unidos).</p>
+<p>En la Universidad del Quindío es profesor de flauta y de asignaturas teóricas, asesor del área de música del Instituto de Bellas Artes e integrante del equipo que trabaja en la creación del pregrado en Música Instrumental.</p>
+<p>Su trabajo creativo explora la composición para flauta sola inspirada en los paisajes sonoros de las aves andinas.</p></div>
+<div class="en"><p>Andrés Chávez is a professional flutist born in Santuario, Risaralda, Colombia. He holds a degree in Music Education from Universidad Tecnológica de Pereira and a Master's in Music Performance from Southeastern Louisiana University (USA).</p>
+<p>At Universidad del Quindío, he teaches flute and music theory, serves as music area advisor at the Instituto de Bellas Artes, and belongs to the team creating the undergraduate program in Instrumental Music.</p>
+<p>His creative work explores composition for solo flute inspired by the soundscapes of Andean birds.</p></div></section>
+<style>.tl{list-style:none;padding:0}.tl li{display:grid;grid-template-columns:120px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}.tl b{color:var(--acc);font-weight:600}@media(max-width:500px){.tl li{grid-template-columns:1fr;gap:2px}}</style>
+<section id="trayectoria"><h2><span class="es">Trayectoria</span><span class="en">Career</span></h2><ul class="tl">
+<li><b>2010–2012</b><div><span class="es">Orquesta del Festival Internacional de Flautistas, Quito</span><span class="en">Orchestra of the International Flute Festival, Quito</span></div></li>
+<li><b>2013</b><div>Flute Orchestra of the Americas</div></li>
+<li><b><span class="es">Gestión</span><span class="en">Leadership</span></b><div><span class="es">Exdirector del Encuentro Internacional de Flautistas «El Flautín del Bosque»</span><span class="en">Former director of the El Flautín del Bosque International Flute Meeting</span></div></li>
+<li><b><span class="es">Cultura</span><span class="en">Culture</span></b><div><span class="es">Cofundador del Festival Cultural y Ambiental «A la Sombra del Tatamá»</span><span class="en">Co-founder of the A la Sombra del Tatamá cultural and environmental festival</span></div></li>
+</ul></section>
+<style>.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.grid article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}.grid h3{font-size:1.35rem;margin-bottom:8px}</style>
+<section id="proyectos"><h2><span class="es">Proyectos</span><span class="en">Projects</span></h2><p class="es">Desde su experiencia como músico, Andrés diseña y dirige la arquitectura de aplicaciones educativas que responden a necesidades reales de los estudiantes y que ya ha llevado al aula.</p>
+<p class="en">Drawing on his experience as a musician, Andrés designs and leads the architecture of educational apps that meet students' real needs, and he has already brought them into the classroom.</p>
+<div class="grid" style="margin-top:22px">
+<article><h3><span class="es">Pregrado en Música Instrumental</span><span class="en">Instrumental Music degree</span></h3><p class="es">Integra el equipo que trabaja para que la Universidad del Quindío cuente con un programa profesional de música. El pregrado se encuentra en proceso de creación.</p><p class="en">He belongs to the team working to give Universidad del Quindío a professional music program. The degree is still being created.</p></article>
+<article><h3>Audikus</h3><p class="es">Entrenamiento auditivo con intervalos, acordes, escalas y más. Disponible en Google Play.</p><p class="en">Ear training with intervals, chords, scales and more. Available on Google Play.</p><p><a href="https://play.google.com/store/apps/details?id=com.archavez.eartraining">Google Play</a></p></article>
+<article><h3>Armonikus</h3><p class="es">Aplicación web para la escritura a cuatro voces, ya utilizada en clase.</p><p class="en">A web app for four-part writing, already used in class.</p></article>
+<article><h3>Atrile</h3><p class="es"><strong>Próximamente.</strong> Una herramienta de estudio para músicos, con anotación de partituras.</p><p class="en"><strong>Coming soon.</strong> A practice tool for musicians, with score annotation.</p></article>
+<article><h3>Becerra Publicaciones</h3><p class="es">Sello de materiales de educación musical. Novedad de este año: <strong>Cuaderno pentagramado: guía de teoría musical</strong>, en español e inglés, en pasta blanda y dura.</p><p class="es"><a href="https://www.amazon.com/dp/B0GWLRJQVX">Edición en español</a> · <a href="https://www.amazon.com/dp/B0H2FJ7QNV">Edición en inglés</a></p><p class="en">An imprint for music education materials. New this year: <strong>Music Notebook: Music Theory Guide</strong>, in Spanish and English, in paperback and hardcover.</p><p class="en"><a href="https://www.amazon.com/dp/B0GWLRJQVX">Spanish edition</a> · <a href="https://www.amazon.com/dp/B0H2FJ7QNV">English edition</a></p></article>
+</div></section>
+<section id="composiciones"><h2><span class="es">Composiciones</span><span class="en">Compositions</span></h2>
+<div class="grid">
+<article><h3><span class="es">Descarga gratuita</span><span class="en">Free downloads</span></h3><p class="es">Partituras de libre descarga. Próximamente.</p><p class="en">Free sheet music. Coming soon.</p></article>
+<article><h3><span class="es">A la venta</span><span class="en">For sale</span></h3><p class="es">Partituras disponibles para compra. Próximamente.</p><p class="en">Sheet music available for purchase. Coming soon.</p></article>
+</div></section>
+<section id="contacto"><h2><span class="es">Contacto</span><span class="en">Contact</span></h2><p>Email: <a href="mailto:andreschbflute@gmail.com">andreschbflute@gmail.com</a></p><p><a href="https://www.facebook.com/andresflauta">Facebook: andresflauta</a></p></section>
+<script>
+const nav=document.getElementById('nav'),m=document.getElementById('menu'),l=document.getElementById('lang');
+const set=o=>{nav.classList.toggle('open',o);m.setAttribute('aria-expanded',o)};
+m.onclick=()=>set(!nav.classList.contains('open'));nav.onclick=()=>set(false);
+l.onclick=()=>{const en=document.documentElement.lang!=='en';document.documentElement.lang=en?'en':'es';l.textContent=en?'ES':'EN'};
+</script>
+</body></html>
